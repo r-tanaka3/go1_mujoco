@@ -60,7 +60,7 @@ class RlSubPub(Node):
             self.cmd_ang_z = 0.0
             self.velocity_commands = np.array([self.cmd_lin_x, self.cmd_lin_y, self.cmd_ang_z])
         else:
-            self.velocity_commands = np.array([0.3, 0.0, 0.0])
+            self.velocity_commands = np.array([0.4, 0.0, 0.0])
 
         if TEACHER_STUDENT:
             #history
